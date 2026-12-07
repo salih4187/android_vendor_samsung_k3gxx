@@ -60,7 +60,7 @@ PRODUCT_COPY_FILES += \
   vendor/samsung/k3gxx/proprietary/vendor/etc/wifi/nvram_net.txt:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt \
   vendor/samsung/k3gxx/proprietary/vendor/etc/wifi/nvram_net.txt_semco3rd:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_semco3rd \
   vendor/samsung/k3gxx/proprietary/vendor/etc/wifi/nvram_net.txt_wisol:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/nvram_net.txt_wisol \
-  vendor/samsung/k3gxx/proprietary/vendor/lib/hw/camera.vendor.universal5422.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.vendor.universal5422.so \
+  vendor/samsung/k3gxx/proprietary/vendor/lib/hw/camera.universal5422.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.universal5422.so \
   vendor/samsung/k3gxx/proprietary/vendor/lib/libexynoscamera.so:$(TARGET_COPY_OUT_VENDOR)/lib/libexynoscamera.so \
   vendor/samsung/k3gxx/proprietary/vendor/lib/libvdis.so:$(TARGET_COPY_OUT_VENDOR)/lib/libvdis.so \
   vendor/samsung/k3gxx/proprietary/lib/libhwjpeg.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwjpeg.so \
